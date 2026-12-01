@@ -17,19 +17,12 @@ public class DangerZone : MonoBehaviour
     private Collider fireballCollider;
     private bool resolved = false;
 
-    void Start()
-    {
-        fireballCollider = GetComponent<Collider>();
 
-        // Aim at Duck Knight's position when the fireball launches.
-        if (duckKnight != null)
-        {
-            Vector3 target = duckKnight.position;
-            target.y = transform.position.y;
+void Start()
+{
+    fireballCollider = GetComponent<Collider>();
+}
 
-            travelDirection = (target - transform.position).normalized;
-        }
-    }
 
     public void Initialize(Transform target)
 {

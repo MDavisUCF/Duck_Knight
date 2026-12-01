@@ -235,7 +235,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   score: 0
-  roundTime: 60
+  roundTime: 90
   gameRunning: 1
   maxEggs: 4
   currentEggs: 4
@@ -3939,10 +3939,17 @@ MonoBehaviour:
   duckKnight: {fileID: 487384180}
   inputManager: {fileID: 107169735}
   swordCollider: {fileID: 1349767636}
-  minX: -4
-  maxX: 4
-  spawnZ: 2
+  minX: -6.5
+  maxX: 6.75
+  minZ: -3.5
+  maxZ: 6
+  edgeInset: 0.5
   spawnHeight: 0.5
+  snapToGround: 1
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 24
+  groundRayStartHeight: 30
   roundDuration: 60
   startingInterval: 3
   minimumInterval: 0.5
@@ -4439,15 +4446,21 @@ MonoBehaviour:
   duckKnight: {fileID: 487384180}
   inputManager: {fileID: 107169735}
   shieldCollider: {fileID: 1236349582}
-  minX: -4
-  maxX: 4
-  spawnZ: 2
+  minX: -6.5
+  maxX: 6.75
+  minZ: -3.5
+  maxZ: 6
+  edgeInset: 0.5
   spawnHeight: 1
   roundDuration: 90
-  startingInterval: 8
+  startingInterval: 7
   minimumInterval: 0.5
-  maxFireballs: 5
-  fireballLifetime: 8
+  maxFireballs: 15
+  enableDoubleVolleys: 1
+  doubleVolleyStartProgress: 0.33
+  doubleVolleyChance: 0.5
+  guaranteedDoubleProgress: 0.67
+  fireballLifetime: 10
 --- !u!4 &1690037031
 Transform:
   m_ObjectHideFlags: 0
